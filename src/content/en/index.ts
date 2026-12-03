@@ -12,7 +12,7 @@ const profile: SiteContent['profile'] = {
   headline:
     'I build web interfaces that control real things: 3D, virtual reality, voice, and gestures connected to cloud systems.',
   summary:
-    'I study Computer Systems Engineering at the Tecnológico Nacional de México, Pachuca campus. I work mostly with modern JavaScript and browser APIs (Three.js, WebXR, speech, camera, and phone sensors), consume REST APIs and WebSockets, and deploy to Vercel, GitHub Pages, and AWS. Here is the evidence from my most complete projects: what problem they solved, what I decided, and what came out of it.',
+    'I study Computer Systems Engineering at the Tecnológico Nacional de México, Pachuca campus. I focus on frontend web development, UI/UX interface design, and service integration through REST APIs and WebSockets, and I deploy to Vercel, GitHub Pages, and AWS. I am interested in applying generative AI, intelligent agents, and automation to build digital solutions. Here is the evidence from my most complete projects: what problem they solved, what I decided, and what came out of it.',
   location: 'Pachuca, Hidalgo, Mexico',
   availability: 'Available for internships and frontend projects',
 };
@@ -182,14 +182,24 @@ export const en: SiteContent = {
   skills: [
     {
       icon: 'layout',
-      name: 'Frontend and design',
+      name: 'Web and frontend development',
       items: [
-        'JavaScript (ES6+)',
-        'HTML5 and CSS3',
-        'React and Tailwind CSS',
-        'Bootstrap 5',
-        'Responsive design',
-        'Figma and prototyping',
+        'HTML5, CSS3, and JavaScript (ES6+)',
+        'React',
+        'Tailwind CSS and Bootstrap 5',
+        'Responsive web design',
+        'API consumption (Fetch and REST)',
+      ],
+    },
+    {
+      icon: 'layers',
+      name: 'Interface design (UI/UX)',
+      items: [
+        'Figma',
+        'Interactive prototyping',
+        'Wireframes',
+        'Information architecture',
+        'Adaptive design',
       ],
     },
     {
@@ -207,7 +217,7 @@ export const en: SiteContent = {
       icon: 'server',
       name: 'Services and backend',
       items: [
-        'REST APIs, JSON, and Fetch',
+        'RESTful APIs, HTTP/HTTPS, and JSON',
         'WebSockets',
         'FastAPI and Spring Boot',
         'Node.js with Express',
@@ -219,21 +229,42 @@ export const en: SiteContent = {
       name: 'Cloud, networks, and IoT',
       items: [
         'AWS (EC2 and RDS)',
-        'Vercel and GitHub Pages',
         'IPv4, IPv6, and VLSM',
         'Cisco Packet Tracer',
         'Cybersecurity and network defense fundamentals',
-        'Microcontrollers, sensors, and telemetry',
+        'Sensors, microcontrollers, and real-time telemetry',
       ],
     },
     {
       icon: 'sparkles',
-      name: 'Complementary',
+      name: 'Artificial intelligence',
       items: [
-        'Generative AI and prompt engineering',
-        'Agile methodologies',
-        'Git, GitHub, and npm',
+        'Generative AI fundamentals',
+        'Prompt engineering',
+        'AI API integration',
+        'Process automation',
+      ],
+    },
+    {
+      icon: 'wrench',
+      name: 'Tools and deployment',
+      items: [
+        'Git and GitHub',
+        'npm',
+        'VS Code',
+        'Vercel and GitHub Pages',
+        'Continuous deployment (CI/CD)',
+      ],
+    },
+    {
+      icon: 'users',
+      name: 'Soft skills',
+      items: [
         'Teamwork',
+        'Effective communication',
+        'Problem solving',
+        'Analytical thinking',
+        'Continuous learning',
       ],
     },
     {

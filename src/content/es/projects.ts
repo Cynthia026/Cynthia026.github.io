@@ -50,7 +50,7 @@ export const projects: Project[] = [
       { name: 'API', detail: 'FastAPI en AWS EC2, roles y validación de propiedad' },
       { name: 'Datos', detail: 'MySQL en Amazon RDS con 21 procedimientos almacenados' },
     ],
-    demoUrl: 'https://cynthia026.github.io/vehiculo-iot-vr/',
+    demoUrl: 'https://cynthia026.github.io/vehiculo-iot-vr-ia/',
     repoUrl: `${GH}/vehiculo-iot-vr-ia`,
     related: [
       { label: 'API (FastAPI)', href: `${GH}/api-vehiculo-iot` },

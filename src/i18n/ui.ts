@@ -24,7 +24,6 @@ const es = {
     contact: 'Contacto',
   },
   hero: {
-    kicker: 'Portafolio técnico, revisión 2026',
     seeProjects: 'Ver proyectos',
     downloadCv: 'Descargar CV',
     figure: 'Fig.',
@@ -143,7 +142,6 @@ const en: UiStrings = {
     contact: 'Contact',
   },
   hero: {
-    kicker: 'Technical portfolio, revision 2026',
     seeProjects: 'See projects',
     downloadCv: 'Download CV (Spanish)',
     figure: 'Fig.',

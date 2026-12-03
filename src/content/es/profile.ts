@@ -6,7 +6,7 @@ export const profile: Profile = {
   headline:
     'Hago interfaces web que controlan cosas reales: 3D, realidad virtual, voz y gestos conectados a sistemas en la nube.',
   summary:
-    'Estudio Ingeniería en Sistemas Computacionales en el Tecnológico Nacional de México, campus Pachuca. Trabajo sobre todo con JavaScript moderno y las APIs del navegador (Three.js, WebXR, voz, cámara y sensores del celular), consumo APIs REST y WebSockets, y publico en Vercel, GitHub Pages y AWS. Aquí está la evidencia de mis proyectos más completos: qué problema resolvían, qué decidí y qué resultó.',
+    'Estudio Ingeniería en Sistemas Computacionales en el Tecnológico Nacional de México, campus Pachuca. Me enfoco en desarrollo web frontend, diseño de interfaces UI/UX e integración de servicios mediante APIs REST y WebSockets, y publico en Vercel, GitHub Pages y AWS. Me interesa aplicar la IA generativa, los agentes inteligentes y la automatización para crear soluciones digitales. Aquí está la evidencia de mis proyectos más completos: qué problema resolvían, qué decidí y qué resultó.',
   location: 'Pachuca, Hidalgo, México',
   email: 'cm2323263@gmail.com',
   phone: '+52 771 343 8834',

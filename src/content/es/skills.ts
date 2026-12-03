@@ -3,14 +3,24 @@ import type { SkillGroup } from '@/types/content';
 export const skills: SkillGroup[] = [
   {
     icon: 'layout',
-    name: 'Frontend y diseño',
+    name: 'Desarrollo web y frontend',
     items: [
-      'JavaScript (ES6+)',
-      'HTML5 y CSS3',
-      'React y Tailwind CSS',
-      'Bootstrap 5',
-      'Diseño responsivo',
-      'Figma y prototipado',
+      'HTML5, CSS3 y JavaScript (ES6+)',
+      'React',
+      'Tailwind CSS y Bootstrap 5',
+      'Diseño web responsivo',
+      'Consumo de APIs (Fetch y REST)',
+    ],
+  },
+  {
+    icon: 'layers',
+    name: 'Diseño de interfaces (UI/UX)',
+    items: [
+      'Figma',
+      'Prototipado interactivo',
+      'Wireframes',
+      'Arquitectura de información',
+      'Diseño adaptable',
     ],
   },
   {
@@ -28,7 +38,7 @@ export const skills: SkillGroup[] = [
     icon: 'server',
     name: 'Servicios y backend',
     items: [
-      'APIs REST, JSON y Fetch',
+      'APIs RESTful, HTTP/HTTPS y JSON',
       'WebSockets',
       'FastAPI y Spring Boot',
       'Node.js con Express',
@@ -40,21 +50,42 @@ export const skills: SkillGroup[] = [
     name: 'Nube, redes e IoT',
     items: [
       'AWS (EC2 y RDS)',
-      'Vercel y GitHub Pages',
       'IPv4, IPv6 y VLSM',
       'Cisco Packet Tracer',
       'Fundamentos de ciberseguridad y defensa de redes',
-      'Microcontroladores, sensores y telemetría',
+      'Sensores, microcontroladores y telemetría en tiempo real',
     ],
   },
   {
     icon: 'sparkles',
-    name: 'Complementarias',
+    name: 'Inteligencia artificial',
     items: [
-      'IA generativa e ingeniería de prompts',
-      'Metodologías ágiles',
-      'Git, GitHub y npm',
-      'Trabajo colaborativo',
+      'Fundamentos de IA generativa',
+      'Ingeniería de prompts',
+      'Integración de APIs de IA',
+      'Automatización de procesos',
+    ],
+  },
+  {
+    icon: 'wrench',
+    name: 'Herramientas y despliegue',
+    items: [
+      'Git y GitHub',
+      'npm',
+      'VS Code',
+      'Vercel y GitHub Pages',
+      'Despliegue continuo (CI/CD)',
+    ],
+  },
+  {
+    icon: 'users',
+    name: 'Habilidades interpersonales',
+    items: [
+      'Trabajo en equipo',
+      'Comunicación efectiva',
+      'Resolución de problemas',
+      'Pensamiento analítico',
+      'Aprendizaje continuo',
     ],
   },
   {

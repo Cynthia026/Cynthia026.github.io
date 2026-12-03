@@ -19,7 +19,6 @@ export function Hero() {
       <CircuitBackground />
       <div className={`container ${styles.grid}`}>
         <div className={styles.text}>
-          <p className={styles.kicker}>{t.hero.kicker}</p>
           <h1 id="hero-title" className={styles.name}>
             {first} <span className={styles.last}>{rest.join(' ')}</span>
           </h1>
