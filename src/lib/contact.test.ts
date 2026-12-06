@@ -2,6 +2,6 @@ import { toTelHref } from './contact';
 
 describe('toTelHref', () => {
   it('quita espacios, guiones y paréntesis', () => {
-    expect(toTelHref('(+52) 771-343 8834')).toBe('tel:+527713438834');
+    expect(toTelHref('(+52) 55-1234 5678')).toBe('tel:+525512345678');
   });
 });

@@ -20,7 +20,7 @@ export interface Profile {
   summary: string;
   location: string;
   email: string;
-  /** Teléfono en formato legible, p. ej. «+52 771 343 8834». */
+  /** Teléfono en formato legible, p. ej. «+52 55 1234 5678». */
   phone?: string;
   availability: string;
   cvUrl?: string;
